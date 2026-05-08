@@ -876,7 +876,137 @@
   }
 
   /* ═══════════════════════════════════════
-     SLIDE 9 — BRANDING GUIDELINES (was 7)
+     SLIDE 9 — AUDIO QUALITY
+  ═══════════════════════════════════════ */
+  #saud .inner {
+    position: absolute; inset: 0;
+    padding: 110px 90px 40px;
+    display: flex; flex-direction: column; gap: 22px;
+  }
+  #saud .top { display: flex; flex-direction: column; gap: 16px; }
+  #saud h2 { font-size: 46px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
+  #saud h2 em { color: var(--blue); font-style: italic; font-weight: 800; }
+  #saud .subhead {
+    font-size: 21px; color: var(--off-white); line-height: 1.4; max-width: 1600px;
+  }
+  #saud .columns {
+    display: grid; grid-template-columns: 1.1fr 1fr; gap: 24px;
+    flex: 1; min-height: 0;
+  }
+
+  /* LEFT — pillars */
+  #saud .pillars {
+    display: flex; flex-direction: column; gap: 12px;
+  }
+  #saud .pillar {
+    display: flex; gap: 18px; align-items: flex-start;
+    padding: 14px 20px; border-radius: 10px;
+    background: var(--navy-mid); border: 1px solid var(--rule);
+  }
+  #saud .pillar .num {
+    width: 42px; height: 42px; border-radius: 10px;
+    background: var(--blue-dim); border: 1px solid var(--blue);
+    display: flex; align-items: center; justify-content: center;
+    color: var(--blue); font-weight: 800; font-size: 19px;
+    flex-shrink: 0;
+  }
+  #saud .pillar h4 { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+  #saud .pillar p { font-size: 19px; color: var(--off-white); line-height: 1.4; }
+
+  /* RIGHT — vocal-vs-music meter */
+  #saud .meter-card {
+    background: var(--navy-mid); border: 1px solid var(--rule);
+    border-radius: 12px; padding: 18px 22px;
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  #saud .meter-card .meter-title {
+    font-size: 22px; font-weight: 700; letter-spacing: -0.01em;
+  }
+  #saud .meter-card .meter-sub {
+    font-size: 19px; color: var(--off-white); line-height: 1.4; margin-top: 4px;
+  }
+  #saud .meter-card .meter-sub strong { color: var(--blue-light); font-weight: 700; }
+  #saud .bar-row {
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  #saud .bar-row .bar-label {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-size: 19px; font-weight: 600;
+  }
+  #saud .bar-row .bar-label .level {
+    font-family: 'SF Mono', Menlo, monospace;
+    color: var(--blue-light); font-weight: 700;
+  }
+  #saud .bar {
+    height: 14px; border-radius: 7px;
+    background: rgba(255,255,255,0.06);
+    border: 1px solid var(--rule);
+    overflow: hidden; position: relative;
+  }
+  #saud .bar .fill {
+    height: 100%; border-radius: 7px;
+  }
+  #saud .bar .fill.vocals {
+    width: 88%;
+    background: linear-gradient(90deg, var(--blue) 0%, var(--blue-light) 100%);
+  }
+  #saud .bar .fill.music {
+    width: 32%;
+    background: linear-gradient(90deg, rgba(30,156,240,0.5) 0%, rgba(30,156,240,0.7) 100%);
+  }
+  /* EQ visual */
+  #saud .eq {
+    background: #0a0e22; border: 1px solid var(--rule);
+    border-radius: 8px; padding: 14px 16px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  #saud .eq .eq-head {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 16px; color: var(--muted); letter-spacing: 0.06em; text-transform: uppercase;
+  }
+  #saud .eq .eq-head .eq-tag {
+    color: var(--blue-light); font-weight: 700;
+  }
+  #saud .eq-bands {
+    display: grid; grid-template-columns: repeat(10, 1fr); gap: 5px;
+    align-items: end; height: 60px;
+  }
+  #saud .eq-bands .band {
+    background: linear-gradient(180deg, var(--blue) 0%, rgba(30,156,240,0.4) 100%);
+    border-radius: 3px;
+    width: 100%;
+  }
+  #saud .eq-bands .band.dim {
+    background: linear-gradient(180deg, rgba(30,156,240,0.45) 0%, rgba(30,156,240,0.18) 100%);
+  }
+  #saud .eq-labels {
+    display: grid; grid-template-columns: repeat(10, 1fr); gap: 5px;
+    font-size: 13px; color: var(--muted); text-align: center;
+    font-family: 'SF Mono', Menlo, monospace;
+  }
+  #saud .eq-note {
+    font-size: 17px; color: var(--off-white); line-height: 1.4;
+    padding-top: 4px; border-top: 1px solid var(--rule);
+  }
+  #saud .eq-note strong { color: var(--blue-light); font-weight: 700; }
+
+  #saud .mandate {
+    background: var(--blue-dim); border: 1px solid var(--blue);
+    padding: 12px 22px; border-radius: 10px;
+    font-size: 19px; font-weight: 600; color: var(--white);
+    line-height: 1.35;
+    display: flex; align-items: center; gap: 14px;
+  }
+  #saud .mandate::before {
+    content: "!";
+    width: 26px; height: 26px; border-radius: 50%;
+    background: var(--blue); color: var(--navy);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 900; flex-shrink: 0; font-size: 19px;
+  }
+
+  /* ═══════════════════════════════════════
+     SLIDE 10 — BRANDING GUIDELINES (was 7)
   ═══════════════════════════════════════ */
   #s7 .inner {
     position: absolute; inset: 0;
@@ -1680,7 +1810,101 @@
     </div>
   </section>
 
-  <!-- ═══ SLIDE 9: BRANDING GUIDELINES (was 7) ═══ -->
+  <!-- ═══ SLIDE 9: AUDIO QUALITY ═══ -->
+  <section id="saud" data-screen-label="09 Audio Quality">
+    <div class="nav-bar">
+      <div class="nav-logo">
+        <img src="sendblue-logo.png" alt="">
+        <span>Sendblue</span>
+      </div>
+      <span class="slide-num">09 / 16</span>
+    </div>
+    <div class="inner">
+      <div class="top">
+        <span class="label">Audio Standard</span>
+        <div class="rule-h"></div>
+        <h2>Audio Has To <em>Sound Pro</em></h2>
+        <div class="subhead">We will always provide you with the cleanest source audio we have. Your job is to make it sound professional in the final cut. If we send you a raw DJI mic file with room noise or hum, you de-noise it, EQ it, and bring the vocal forward. Reels that sound thin, muddy, or noisy will not be accepted — audio quality is part of the style rule.</div>
+      </div>
+
+      <div class="columns">
+        <div class="pillars">
+          <div class="pillar">
+            <div class="num">01</div>
+            <div>
+              <h4>Clean the raw audio</h4>
+              <p>Run de-noise, de-hum, and de-reverb on any raw mic file. Remove background noise, mouth clicks, and ambient hum before you touch anything else. Raw &ne; final.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="num">02</div>
+            <div>
+              <h4>Vocals must be strong &amp; present</h4>
+              <p>The voice has to sit forward in the mix — punchy, clear, and consistent in level across cuts. Use compression and a touch of EQ to make it sound full, not thin.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="num">03</div>
+            <div>
+              <h4>Music never overpowers vocals</h4>
+              <p>Music supports the vocal — it never competes with it. Duck the music under spoken lines. If you can't hear every word clearly, the music is too loud.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="num">04</div>
+            <div>
+              <h4>If it sounds bad, it gets rejected</h4>
+              <p>Hissy, peaking, muffled, or muddy audio is an automatic reject — same weight as a caption error under the 2 Strike Rule. Listen on headphones before exporting.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="meter-card">
+          <div>
+            <div class="meter-title">The Vocal &gt; Music Rule</div>
+            <div class="meter-sub" style="margin-top:8px">Vocals should always read as the dominant track. <strong>Vocals up, music tucked underneath</strong> — never the other way around.</div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-label"><span>Vocals</span><span class="level">−3 dB</span></div>
+            <div class="bar"><div class="fill vocals"></div></div>
+          </div>
+          <div class="bar-row">
+            <div class="bar-label"><span>Music bed</span><span class="level">−18 dB</span></div>
+            <div class="bar"><div class="fill music"></div></div>
+          </div>
+
+          <div class="eq">
+            <div class="eq-head">
+              <span>Premiere · Equalizer (10-Band)</span>
+              <span class="eq-tag">Music bus</span>
+            </div>
+            <div class="eq-bands">
+              <div class="band dim" style="height:35%"></div>
+              <div class="band dim" style="height:42%"></div>
+              <div class="band dim" style="height:50%"></div>
+              <div class="band" style="height:62%"></div>
+              <div class="band" style="height:55%"></div>
+              <div class="band dim" style="height:40%"></div>
+              <div class="band dim" style="height:32%"></div>
+              <div class="band dim" style="height:28%"></div>
+              <div class="band dim" style="height:30%"></div>
+              <div class="band dim" style="height:34%"></div>
+            </div>
+            <div class="eq-labels">
+              <span>31</span><span>62</span><span>125</span><span>250</span><span>500</span>
+              <span>1k</span><span>2k</span><span>4k</span><span>8k</span><span>16k</span>
+            </div>
+            <div class="eq-note">In Premiere Pro, drop the <strong>EQ 10-band</strong> on the music bus and pull the dials down so the bed sits muffled under the vocal. Quick way to make sure the music never fights the voice.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mandate">We supply the best source audio we can. You are responsible for the final mix. Bad audio = automatic reject, regardless of how good the visuals are.</div>
+    </div>
+  </section>
+
+  <!-- ═══ SLIDE 10: BRANDING GUIDELINES (was 7) ═══ -->
   <section id="s7" data-screen-label="07 Branding Guidelines">
     <div class="nav-bar">
       <div class="nav-logo">
